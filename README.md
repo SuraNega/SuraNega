@@ -146,7 +146,7 @@ A delivery platform connecting customers with **local restaurants, supermarkets,
 
 | | Platform | Handle |
 |:-:|---|---|
-| <img src="https://cdn.simpleicons.org/gmail/EA4335" width="20"/> | **Email** | [suranega43@gmail.com](mailto:suranega43@gmail.com) |
+| <img src="https://cdn.simpleicons.org/gmail/EA4335" width="20"/> | **Email** | [nega.suraphel.dev@gmail.com](mailto:suranega43@gmail.com) |
 | <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="20"/> | **WhatsApp** | [@sura_nega](https://wa.me/sura_nega) |
 | <img src="https://cdn.simpleicons.org/discord/5865F2" width="20"/> | **Discord** | [sura_nega](https://discord.gg/sura_nega) |
 
