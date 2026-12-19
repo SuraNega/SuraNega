@@ -1,152 +1,150 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<!-- ╔══════════════════════════════════════════════════════════════╗
+     ║                    SURAPHEL NEGA · README                    ║
+     ╚══════════════════════════════════════════════════════════════╝ -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Suraphel%20Nega&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Mobile%20App%20Developer&descAlignY=58&descSize=20&animation=fadeIn" alt="Header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:078930,50:FCDD09,100:DA121A&height=210&text=SURAPHEL%20NEGA&fontSize=56&fontColor=ffffff&stroke=0d1117&strokeWidth=2&fontAlignY=42&rotate=-4&desc=full-stack%20%E2%9C%A6%20mobile%20%E2%9C%A6%20backend&descSize=18&descAlignY=64&descAlign=48&animation=twinkling" width="100%" alt="Suraphel Nega"/>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+web+apps+that+scale+%F0%9F%9A%80;Shipping+mobile+apps+with+React+Native+%F0%9F%93%B1;Designing+clean+backend+APIs+%E2%9A%99%EF%B8%8F;Turning+ideas+into+real+products+%F0%9F%92%A1" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=700&color=FCDD09&center=true&vCenter=true&width=640&lines=%3E+npm+run+build-ideas;%3E+shipping+React+Native+apps+%F0%9F%93%B1;%3E+wiring+APIs+with+Node+%2B+PostgreSQL;%3E+from+idea+%E2%86%92+production+%E2%9C%93" alt="typing"/>
 </p>
 
 <p align="center">
-  <a href="mailto:nega.suraphel.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-nega.suraphel.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://wa.me/sura_nega"><img src="https://img.shields.io/badge/WhatsApp-@sura__nega-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-  <a href="https://discord.gg/sura_nega"><img src="https://img.shields.io/badge/Discord-sura__nega-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+  <a href="mailto:nega.suraphel.dev@gmail.com"><img src="https://img.shields.io/badge/nega.suraphel.dev@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117" alt="Email"/></a>
+  <a href="https://wa.me/sura_nega"><img src="https://img.shields.io/badge/@sura__nega-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25D366&labelColor=0d1117" alt="WhatsApp"/></a>
+  <a href="https://discord.gg/sura_nega"><img src="https://img.shields.io/badge/sura__nega-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=0d1117" alt="Discord"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SuraNega&label=Profile%20Views&color=7c3aed&style=flat-square" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/SuraNega?label=Followers&style=flat-square&color=7c3aed&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-22c55e?style=flat-square" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/●%20available%20for%20work-078930?style=flat&labelColor=0d1117" alt="available"/>
+  <img src="https://komarev.com/ghpvc/?username=SuraNega&label=visitors&color=DA121A&style=flat" alt="visitors"/>
+  <img src="https://img.shields.io/github/followers/SuraNega?label=followers&style=flat&color=FCDD09&labelColor=0d1117" alt="followers"/>
 </p>
 
-<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+<br/>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+<!-- ─────────────────────────── WHOAMI ─────────────────────────── -->
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<h2><img src="https://cdn.simpleicons.org/gnubash/FCDD09" width="22"/>&nbsp; whoami</h2>
 
-I build **practical digital products** — from responsive web apps to mobile apps and backend systems. I love turning ideas into functional, scalable solutions and owning the **entire development lifecycle**.
+```bash
+suraphel@dev:~$ cat about.txt
 
-- 💻 &nbsp;Full Stack & Mobile Application Developer
-- 🧱 &nbsp;Frontend interfaces, backend APIs & database-driven apps
-- 🏗️ &nbsp;Into software architecture, system design & scalability
-- 🌍 &nbsp;Solving real-world problems through technology
-- 🌱 &nbsp;Always learning, building & improving
+  ▸ Full Stack & Mobile App Developer
+  ▸ I build practical products: web apps, mobile apps & backend systems
+  ▸ Frontend UIs · REST APIs · database-driven applications
+  ▸ Into software architecture, system design & scalability
+  ▸ I like owning the whole lifecycle — idea → design → code → deploy
 
-</td>
-<td width="40%" valign="top">
+suraphel@dev:~$ echo $CURRENT_FOCUS
+  Full Stack · React Native · Backend Engineering · Real-world products
 
-```js
-const suraphel = {
-  role: "Full Stack Developer",
-  mobile: "React Native · Flutter",
-  backend: ["Node.js", "Express", "PostgreSQL"],
-  focus: [
-    "Full Stack Development",
-    "React Native",
-    "Backend Engineering",
-    "Real-world products",
-  ],
-  openTo: "Collabs & opportunities 🤝",
-};
+suraphel@dev:~$ █
 ```
 
-</td>
-</tr>
-</table>
+<!-- ─────────────────────────── STACK ─────────────────────────── -->
 
-<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
-
-## 🛠️ Tech Stack
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><b>🎨 Frontend & Mobile</b></td>
-    <td align="center" width="33%"><b>⚙️ Backend & Databases</b></td>
-    <td align="center" width="33%"><b>🧰 Languages & Tools</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite,flutter,dart&perline=4&theme=dark" alt="Frontend & Mobile"/></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,php,python,postgres,mysql,sqlite&perline=4&theme=dark" alt="Backend & Databases"/></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=java,c,cpp,ruby,git,github,linux,postman,docker,arduino&perline=4&theme=dark" alt="Languages & Tools"/></td>
-  </tr>
-</table>
-
-<!-- ═══════════════════════════ PROJECT ═══════════════════════════ -->
-
-## 🚀 Featured Project
+<h2>🧰&nbsp; toolbox</h2>
 
 <table>
-<tr>
-<td>
-
-### 🛵 Cibet Delivery
-
-A delivery platform connecting customers with **local restaurants, supermarkets, pharmacies,** and **delivery partners**.
-
-| Feature | Details |
-|---|---|
-| 📱 Multi-app ecosystem | Customer, restaurant & driver applications |
-| 🔌 Backend | REST API with full database integration |
-| 📡 Real-time | Live order updates & delivery tracking |
-| 🗂️ Services | Multiple categories & ordering workflows |
-
-<p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-</p>
-
-<a href="https://cibetdelivery.com"><img src="https://img.shields.io/badge/🌐_Visit_Website-cibetdelivery.com-7c3aed?style=for-the-badge" alt="Visit Cibet Delivery"/></a>
-
-</td>
-</tr>
+  <tr>
+    <td width="170"><b>🟢 Frontend & Mobile</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="38" title="HTML5"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="38" title="CSS3"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="38" title="JavaScript"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="38" title="React / React Native"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" width="38" title="Redux"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="38" title="Vite"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="38" title="Flutter"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="38" title="Dart"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🟡 Backend & Data</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="38" title="Node.js"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/express/white" width="38" title="Express"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="38" title="PHP"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" title="Python"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="38" title="PostgreSQL"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="38" title="MySQL"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="38" title="SQLite"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>🔴 Languages & Tools</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="38" title="Java"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="38" title="C"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="38" title="C++"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" width="38" title="Ruby"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" title="Git"/>&nbsp;
+      <img src="https://cdn.simpleicons.org/github/white" width="38" title="GitHub"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="38" title="Linux"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="38" title="Postman"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="38" title="Docker"/>&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="38" title="Arduino"/>
+    </td>
+  </tr>
 </table>
 
-<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+<!-- ─────────────────────────── PROJECT ─────────────────────────── -->
 
-## 📊 GitHub Analytics
+<h2>🚀&nbsp; shipped</h2>
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <h3>🛵 Cibet Delivery</h3>
+      <p>A delivery platform connecting customers with <b>restaurants, supermarkets, pharmacies</b> and <b>delivery partners</b> — all in one place.</p>
+      <p>
+        ✅ &nbsp;Customer, restaurant & driver apps<br/>
+        ✅ &nbsp;REST API backend + database integration<br/>
+        ✅ &nbsp;Real-time order updates & live tracking<br/>
+        ✅ &nbsp;Multiple service categories & order flows
+      </p>
+      <a href="https://cibetdelivery.com"><img src="https://img.shields.io/badge/launch_site_→-cibetdelivery.com-DA121A?style=for-the-badge&labelColor=0d1117" alt="cibetdelivery.com"/></a>
+    </td>
+    <td width="38%" valign="top">
+      <b>built with</b><br/><br/>
+      <img src="https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB"/><br/>
+      <img src="https://img.shields.io/badge/Redux_Toolkit-0d1117?style=flat-square&logo=redux&logoColor=764ABC"/><br/>
+      <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933"/><br/>
+      <img src="https://img.shields.io/badge/Express.js-0d1117?style=flat-square&logo=express&logoColor=white"/><br/>
+      <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1"/><br/>
+      <img src="https://img.shields.io/badge/Sequelize-0d1117?style=flat-square&logo=sequelize&logoColor=52B0E7"/><br/>
+      <img src="https://img.shields.io/badge/Socket.IO-0d1117?style=flat-square&logo=socketdotio&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+<!-- ─────────────────────────── STATS ─────────────────────────── -->
+
+<h2>📈&nbsp; activity</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SuraNega&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&rank_icon=github&count_private=true" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuraNega&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top Languages"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SuraNega&show_icons=true&hide_border=true&count_private=true&rank_icon=percentile&bg_color=35,0d1117,13261c&title_color=FCDD09&icon_color=078930&text_color=c9d1d9&ring_color=DA121A" alt="stats"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuraNega&layout=donut&langs_count=6&hide_border=true&bg_color=35,0d1117,26130f&title_color=FCDD09&text_color=c9d1d9" alt="top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SuraNega&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=SuraNega&hide_border=true&background=0d1117&ring=078930&fire=DA121A&currStreakNum=FCDD09&currStreakLabel=FCDD09&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" alt="streak"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SuraNega&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=7c3aed&point=f472b6&area=true" alt="Contribution Graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SuraNega&hide_border=true&bg_color=0d1117&color=c9d1d9&title_color=FCDD09&line=078930&point=DA121A&area=true&area_color=078930" alt="contribution graph"/>
 </p>
 
-<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
+<!-- ─────────────────────────── OUTRO ─────────────────────────── -->
 
-## 🤝 Let's Connect
+<br/>
 
 <p align="center">
-  <i>I'm open to interesting projects, collaborations, and opportunities to build useful software.</i>
+  <b>Got an idea worth building? Let's talk — my inbox is open. 🤝</b>
 </p>
 
 <p align="center">
-  <a href="mailto:nega.suraphel.dev@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Gmail"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://wa.me/sura_nega"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" height="40" alt="WhatsApp"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://discord.gg/sura_nega"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord"/></a>
-</p>
-
-
-<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=Building%20things%20that%20solve%20real%20problems%20—%20one%20commit%20at%20a%20time&fontSize=16&fontColor=ffffff&fontAlignY=70" alt="Footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:DA121A,50:FCDD09,100:078930&height=110&section=footer&reversal=true&text=one%20commit%20at%20a%20time&fontSize=18&fontColor=ffffff&stroke=0d1117&strokeWidth=1&fontAlignY=72&rotate=4" width="100%" alt="footer"/>
 </p>
