@@ -11,9 +11,8 @@
 
 <p align="center">
   <a href="mailto:suranega43@gmail.com"><img src="https://img.shields.io/badge/Gmail-suranega43-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://github.com/SuraNega"><img src="https://img.shields.io/badge/GitHub-SuraNega-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://wa.me/sura_nega"><img src="https://img.shields.io/badge/WhatsApp-@sura__nega-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="https://discord.gg/sura_nega"><img src="https://img.shields.io/badge/Discord-sura__nega-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
-  <a href="https://instagram.com/sura_nega"><img src="https://img.shields.io/badge/Instagram-@sura__nega-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
 <p align="center">
@@ -140,19 +139,16 @@ A delivery platform connecting customers with **local restaurants, supermarkets,
 <p align="center">
   <a href="mailto:suranega43@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Gmail"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/SuraNega"><img src="https://cdn.simpleicons.org/github/ffffff" width="40" height="40" alt="GitHub"/></a>
+  <a href="https://wa.me/sura_nega"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="40" height="40" alt="WhatsApp"/></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://discord.gg/sura_nega"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/sura_nega"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="40" height="40" alt="Instagram"/></a>
 </p>
 
 | | Platform | Handle |
 |:-:|---|---|
 | <img src="https://cdn.simpleicons.org/gmail/EA4335" width="20"/> | **Email** | [suranega43@gmail.com](mailto:suranega43@gmail.com) |
-| <img src="https://cdn.simpleicons.org/github/white" width="20"/> | **GitHub** | [@SuraNega](https://github.com/SuraNega) |
+| <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="20"/> | **WhatsApp** | [@sura_nega](https://wa.me/sura_nega) |
 | <img src="https://cdn.simpleicons.org/discord/5865F2" width="20"/> | **Discord** | [sura_nega](https://discord.gg/sura_nega) |
-| <img src="https://cdn.simpleicons.org/instagram/E4405F" width="20"/> | **Instagram** | [@sura_nega](https://instagram.com/sura_nega) |
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
 
