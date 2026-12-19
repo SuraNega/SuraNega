@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:suranega43@gmail.com"><img src="https://img.shields.io/badge/Gmail-suranega43-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="mailto:nega.suraphel.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-suranega43-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://wa.me/sura_nega"><img src="https://img.shields.io/badge/WhatsApp-@sura__nega-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="https://discord.gg/sura_nega"><img src="https://img.shields.io/badge/Discord-sura__nega-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
 </p>
